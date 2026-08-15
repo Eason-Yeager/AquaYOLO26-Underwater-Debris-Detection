@@ -9,7 +9,6 @@ tables end to end.
 - `weights/aquayolo26n_seaclear_seed123.pt`
 - `weights/aquayolo26n_seaclear_seed2024.pt`
 - `weights/aquayolo26s_seaclear_seed42.pt`
-- `weights/aquayolo26n_fp16.engine`
 
 ## Logs
 
