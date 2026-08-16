@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "experiment": "SeaClear main repeated training",
+  "training_seeds": [42, 123, 2024],
+  "split_generation_seed": 42,
+  "n_runs": 3,
+  "runs": [
+    {
+      "seed": 42,
+      "run_name": "seaclear_main_seed42",
+      "checkpoint": "weights/aquayolo26n_seaclear_seed42.pt",
+      "log_directory": "logs/seaclear_main_seed42"
+    },
+    {
+      "seed": 123,
+      "run_name": "seaclear_main_seed123",
+      "checkpoint": "weights/aquayolo26n_seaclear_seed123.pt",
+      "log_directory": "logs/seaclear_main_seed123"
+    },
+    {
+      "seed": 2024,
+      "run_name": "seaclear_main_seed2024",
+      "checkpoint": "weights/aquayolo26n_seaclear_seed2024.pt",
+      "log_directory": "logs/seaclear_main_seed2024"
+    }
+  ]
+}
