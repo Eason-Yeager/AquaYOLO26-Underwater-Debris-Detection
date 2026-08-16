@@ -1,0 +1,7 @@
+Training GPU reported=NVIDIA RTX 4090 24 GB
+Training CPU reported=Intel Core i9-13900K
+System RAM reported=64 GB
+PyTorch reported=2.3.0
+CUDA reported=12.2
+Ultralytics reported=8.3.x
+Checkpoint repository snapshot=ad4df8ff72abed6c3dba8c47a7e6a6a3e2b12422

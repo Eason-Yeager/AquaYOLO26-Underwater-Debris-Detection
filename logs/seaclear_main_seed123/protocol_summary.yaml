@@ -1,0 +1,40 @@
+model:
+  framework: AquaYOLO26
+  base_architecture: YOLO26
+  variant: n
+  initialization_reported: Official YOLO26n weights pretrained on COCO
+  inference_graph_reported: YOLO26 with UWBN; Turb-STAL and DA-ProgLoss training branches removed at inference
+training:
+  epochs: 200
+  batch_size: 16
+  input_resolution: [640, 640]
+  resize_mode: letterbox
+  optimizer: MuSGD
+  initial_learning_rate: 0.01
+  minimum_learning_rate: 0.0001
+  schedule: cosine annealing
+  momentum: 0.937
+  weight_decay: 0.0005
+  warmup_epochs: 3
+  training_device_reported: single NVIDIA RTX 4090 24 GB
+  source_target_interleave_ratio: "1:1"
+  model_selection_data_reported: SeaClear validation split only; test data not used for model selection
+random_seed:
+  requested: 123
+  effective_seed: 123
+augmentation:
+  mosaic_probability_epochs_1_to_190: 1.0
+  mosaic_probability_epochs_191_to_200: 0.0
+  mixup_probability: 0.15
+  horizontal_flip_probability: 0.5
+  hsv_h: 0.015
+  hsv_s: 0.7
+  hsv_v: 0.4
+  degrees: 10
+data:
+  source: data/seaclear.yaml
+  target_unlabeled: data/trashcan_uda.yaml
+enabled_training_modules:
+  - UWBN
+  - Turb-STAL
+  - DA-ProgLoss
