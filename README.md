@@ -9,11 +9,7 @@ target-unlabeled adaptation, and Trash-ICRA19 zero-shot evaluation.
 
 ## Release Status
 
-This repository currently provides selected code, annotations, and
-dataset-related resources for review and early reproducibility. The complete
-implementation, training and evaluation scripts, model checkpoints,
-configuration files, and releasable dataset materials will be made publicly
-available upon final acceptance of the paper. Third-party datasets remain
+The source code, model configuration files, training and evaluation scripts, random-seed settings, TensorRT export scripts, and Jetson Orin NX benchmarking scripts used in this study are publicly available. Third-party datasets remain
 subject to their original licenses.
 
 ## Layout
